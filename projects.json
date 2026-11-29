@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-11-26T15:12:49.980Z",
+  "generatedAt": "2026-11-29T14:14:05.794Z",
   "user": "PierreCyrilDecrock",
   "projects": [
+    {
+      "name": "FicheImmo",
+      "description": "",
+      "pushed": "2026-11-29T10:32:04Z",
+      "hasPages": true,
+      "fork": false,
+      "archived": false,
+      "lang": "HTML",
+      "url": "https://pierrecyrildecrock.github.io/FicheImmo/",
+      "repoUrl": "https://github.com/PierreCyrilDecrock/FicheImmo",
+      "error": "HTTP 404"
+    },
     {
       "name": "ImmoCRM",
       "description": "",
