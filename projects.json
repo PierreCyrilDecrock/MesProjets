@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-11-29T14:14:05.794Z",
+  "generatedAt": "2026-12-09T18:58:25.886Z",
   "user": "PierreCyrilDecrock",
   "projects": [
+    {
+      "name": "ImmoCRM",
+      "description": "",
+      "pushed": "2026-12-08T23:43:47Z",
+      "hasPages": true,
+      "fork": false,
+      "archived": false,
+      "lang": "TypeScript",
+      "url": "https://pierrecyrildecrock.github.io/ImmoCRM/",
+      "repoUrl": "https://github.com/PierreCyrilDecrock/ImmoCRM",
+      "shot": "shots/ImmoCRM.jpg?v=1796773427",
+      "icon": "icons/projects/ImmoCRM.png?v=1796773427",
+      "iconKind": "site"
+    },
     {
       "name": "FicheImmo",
       "description": "",
@@ -13,20 +27,6 @@
       "url": "https://pierrecyrildecrock.github.io/FicheImmo/",
       "repoUrl": "https://github.com/PierreCyrilDecrock/FicheImmo",
       "error": "HTTP 404"
-    },
-    {
-      "name": "ImmoCRM",
-      "description": "",
-      "pushed": "2026-11-25T17:35:18Z",
-      "hasPages": true,
-      "fork": false,
-      "archived": false,
-      "lang": "TypeScript",
-      "url": "https://pierrecyrildecrock.github.io/ImmoCRM/",
-      "repoUrl": "https://github.com/PierreCyrilDecrock/ImmoCRM",
-      "shot": "shots/ImmoCRM.jpg?v=1795628118",
-      "icon": "icons/projects/ImmoCRM.png?v=1795628118",
-      "iconKind": "site"
     },
     {
       "name": "Prenoms",
