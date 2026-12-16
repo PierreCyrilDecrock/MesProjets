@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T22:35:26.162Z",
+  "generatedAt": "2026-12-16T01:08:51.548Z",
   "user": "PierreCyrilDecrock",
   "projects": [
     {
       "name": "ImmoCRM",
       "description": "",
-      "pushed": "2026-12-14T20:09:11Z",
+      "pushed": "2026-12-15T14:22:24Z",
       "hasPages": true,
       "fork": false,
       "archived": false,
       "lang": "TypeScript",
       "url": "https://pierrecyrildecrock.github.io/ImmoCRM/",
       "repoUrl": "https://github.com/PierreCyrilDecrock/ImmoCRM",
-      "shot": "shots/ImmoCRM.jpg?v=1797278951",
-      "icon": "icons/projects/ImmoCRM.png?v=1797278951",
+      "shot": "shots/ImmoCRM.jpg?v=1797344544",
+      "icon": "icons/projects/ImmoCRM.png?v=1797344544",
       "iconKind": "site"
     },
     {
