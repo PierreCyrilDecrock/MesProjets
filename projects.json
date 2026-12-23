@@ -1,19 +1,33 @@
 {
-  "generatedAt": "2026-12-22T12:40:37.941Z",
+  "generatedAt": "2026-12-23T12:18:34.364Z",
   "user": "PierreCyrilDecrock",
   "projects": [
     {
       "name": "ImmoCRM",
       "description": "",
-      "pushed": "2026-12-22T00:03:09Z",
+      "pushed": "2026-12-23T01:19:19Z",
       "hasPages": true,
       "fork": false,
       "archived": false,
       "lang": "TypeScript",
       "url": "https://pierrecyrildecrock.github.io/ImmoCRM/",
       "repoUrl": "https://github.com/PierreCyrilDecrock/ImmoCRM",
-      "shot": "shots/ImmoCRM.jpg?v=1797897789",
-      "icon": "icons/projects/ImmoCRM.png?v=1797897789",
+      "shot": "shots/ImmoCRM.jpg?v=1797988759",
+      "icon": "icons/projects/ImmoCRM.png?v=1797988759",
+      "iconKind": "site"
+    },
+    {
+      "name": "Salt-Pepper",
+      "description": "",
+      "pushed": "2026-12-23T00:19:13Z",
+      "hasPages": true,
+      "fork": false,
+      "archived": false,
+      "lang": "JavaScript",
+      "url": "https://pierrecyrildecrock.github.io/Salt-Pepper/",
+      "repoUrl": "https://github.com/PierreCyrilDecrock/Salt-Pepper",
+      "shot": "shots/Salt-Pepper.jpg?v=1797985153",
+      "icon": "icons/projects/Salt-Pepper.png?v=1797985153",
       "iconKind": "site"
     },
     {
