@@ -1,7 +1,21 @@
 {
-  "generatedAt": "2026-12-23T12:18:34.364Z",
+  "generatedAt": "2026-12-24T12:26:02.993Z",
   "user": "PierreCyrilDecrock",
   "projects": [
+    {
+      "name": "Calculette-Immo",
+      "description": "",
+      "pushed": "2026-12-24T11:38:35Z",
+      "hasPages": true,
+      "fork": false,
+      "archived": false,
+      "lang": "TypeScript",
+      "url": "https://pierrecyrildecrock.github.io/Calculette-Immo/",
+      "repoUrl": "https://github.com/PierreCyrilDecrock/Calculette-Immo",
+      "shot": "shots/Calculette-Immo.jpg?v=1798112315",
+      "icon": "icons/projects/Calculette-Immo.png?v=1798112315",
+      "iconKind": "site"
+    },
     {
       "name": "ImmoCRM",
       "description": "",
