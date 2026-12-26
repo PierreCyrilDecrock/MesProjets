@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-25T12:11:37.574Z",
+  "generatedAt": "2026-12-26T11:40:33.682Z",
   "user": "PierreCyrilDecrock",
   "projects": [
     {
       "name": "Objections-Client",
       "description": "",
-      "pushed": "2026-12-25T11:56:16Z",
+      "pushed": "2026-12-25T18:08:51Z",
       "hasPages": true,
       "fork": false,
       "archived": false,
-      "lang": "JavaScript",
+      "lang": "HTML",
       "url": "https://pierrecyrildecrock.github.io/Objections-Client/",
       "repoUrl": "https://github.com/PierreCyrilDecrock/Objections-Client",
-      "shot": "shots/Objections-Client.jpg?v=1798199776",
-      "icon": "icons/projects/Objections-Client.png?v=1798199776",
+      "shot": "shots/Objections-Client.jpg?v=1798222131",
+      "icon": "icons/projects/Objections-Client.png?v=1798222131",
       "iconKind": "site"
     },
     {
