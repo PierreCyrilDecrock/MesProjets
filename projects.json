@@ -1,19 +1,33 @@
 {
-  "generatedAt": "2026-12-30T12:49:40.705Z",
+  "generatedAt": "2026-12-31T13:04:42.168Z",
   "user": "PierreCyrilDecrock",
   "projects": [
     {
       "name": "ImmoCRM",
       "description": "",
-      "pushed": "2026-12-30T11:39:46Z",
+      "pushed": "2026-12-31T12:06:01Z",
       "hasPages": true,
       "fork": false,
       "archived": false,
       "lang": "TypeScript",
       "url": "https://pierrecyrildecrock.github.io/ImmoCRM/",
       "repoUrl": "https://github.com/PierreCyrilDecrock/ImmoCRM",
-      "shot": "shots/ImmoCRM.jpg?v=1798630786",
-      "icon": "icons/projects/ImmoCRM.png?v=1798630786",
+      "shot": "shots/ImmoCRM.jpg?v=1798718761",
+      "icon": "icons/projects/ImmoCRM.png?v=1798718761",
+      "iconKind": "site"
+    },
+    {
+      "name": "Plan3D",
+      "description": "",
+      "pushed": "2026-12-31T09:04:33Z",
+      "hasPages": true,
+      "fork": false,
+      "archived": false,
+      "lang": "JavaScript",
+      "url": "https://pierrecyrildecrock.github.io/Plan3D/",
+      "repoUrl": "https://github.com/PierreCyrilDecrock/Plan3D",
+      "shot": "shots/Plan3D.jpg?v=1798707873",
+      "icon": "icons/projects/Plan3D.png?v=1798707873",
       "iconKind": "site"
     },
     {
